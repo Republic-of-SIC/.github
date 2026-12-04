@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 安全问题
+    url: https://github.com/Republic-of-SIC/.github/security
+    about: 请不要公开提交凭据或漏洞，先阅读 SECURITY.md。
